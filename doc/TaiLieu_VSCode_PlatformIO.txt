@@ -1,0 +1,3 @@
+https://docs.platformio.org/en/latest/integration/ide/vscode.html#quick-start
+
+https://docs.platformio.org/en/latest/integration/ide/vscode.html#user-guide
